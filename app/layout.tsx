@@ -16,9 +16,9 @@ const geistMono = Geist_Mono({
 });
 
 const siteTitle =
-  "Samuel Dassi - AI Engineer | Data Scientist - Recherche d'Alternance (Sept. / Oct. 2026)";
+  "Samuel Dassi - AI Engineer | Data Scientist - Recherche de Stage (Avril 2027)";
 const siteDescription =
-  "Portfolio de Samuel Dassi - Étudiant en Master IA à l'Université de Lille, en recherche active d'une alternance en AI Engineering ou Data Science débutant en Septembre ou Octobre 2026.";
+  "Portfolio de Samuel Dassi - Étudiant en Master IA à l'Université de Lille, en recherche active d'un stage de 5 à 6 mois en AI Engineering ou Data Science à partir d'Avril 2027, pouvant déboucher sur une alternance ou un CDI.";
 
 export const metadata: Metadata = {
   title: {
@@ -36,8 +36,9 @@ export const metadata: Metadata = {
     "Python",
     "Portfolio",
     "Samuel Dassi",
-    "Freelance",
+    "Stage",
     "Alternance",
+    "CDI",
   ],
   authors: [{ name: "Samuel Dassi" }],
   creator: "Samuel Dassi",

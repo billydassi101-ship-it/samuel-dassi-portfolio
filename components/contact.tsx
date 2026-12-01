@@ -75,7 +75,7 @@ export default function Contact() {
             Discutons de votre projet
           </h2>
           <p className="text-muted-foreground text-base sm:text-lg leading-relaxed">
-            Disponible pour échanger sur des opportunités d&apos;alternance (AI Engineer / Data Scientist / ML Engineer) débutant en Septembre ou Octobre 2026.
+            Disponible pour échanger sur des opportunités de stage (AI Engineer / Data Scientist / ML Engineer) à partir d&apos;Avril 2027, pouvant déboucher sur une alternance ou un CDI.
           </p>
         </div>
 

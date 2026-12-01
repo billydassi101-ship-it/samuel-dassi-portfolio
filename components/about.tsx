@@ -69,14 +69,14 @@ export default function About() {
                 <Target className="size-5" />
               </div>
               <h3 className="text-lg font-bold text-foreground">
-                Recherche d&apos;Alternance
+                Recherche de Stage
               </h3>
               <p className="text-sm text-muted-foreground leading-relaxed">
-                Recherche active d&apos;un contrat d&apos;alternance (12 à 24 mois) en AI Engineering, Machine Learning ou Data Science, disponible dès Septembre ou Octobre 2026.
+                Recherche active d&apos;un stage de 5 à 6 mois en AI Engineering, Machine Learning ou Data Science à partir d&apos;Avril 2027, pouvant déboucher sur une alternance ou un CDI au long terme.
               </p>
             </div>
             <Badge variant="outline" className="w-fit border-primary/30 text-primary text-xs font-mono">
-              Septembre / Octobre 2026
+              À partir d&apos;Avril 2027
             </Badge>
           </Card>
 

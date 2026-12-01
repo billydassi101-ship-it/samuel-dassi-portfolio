@@ -70,7 +70,7 @@ export default function Hero() {
                 className="gap-1.5 py-1 px-3 border-primary/40 bg-primary/10 text-primary text-xs sm:text-sm font-semibold"
               >
                 <Briefcase className="size-3.5 text-primary" />
-                <span>Recherche d&apos;alternance · Sept. / Oct. 2026</span>
+                <span>Recherche de stage · Avril 2027</span>
               </Badge>
 
               <Badge
@@ -96,7 +96,7 @@ export default function Hero() {
 
             {/* Value Proposition / Hook */}
             <p className="text-base sm:text-lg md:text-xl text-muted-foreground leading-relaxed">
-              En recherche active d&apos;une alternance de 12 à 24 mois en AI Engineering ou Data Science à compter de Septembre ou Octobre 2026. Je conçois des solutions intelligentes combinant Machine Learning, LLM, RAG et Computer Vision.
+              En recherche active d&apos;un stage de 5 à 6 mois en AI Engineering ou Data Science à partir d&apos;Avril 2027, pouvant déboucher sur une alternance ou un CDI. Je conçois des solutions intelligentes combinant Machine Learning, LLM, RAG et Computer Vision.
             </p>
 
             {/* Key Domain Badges */}
